@@ -2819,6 +2819,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09fac791-9afb-44f8-aec3-20be0ae45bb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/d125397b-afc4-4646-bd94-62a3872457e3")
 		(sheetname "/")
 		(sheetfile "Ocean Harness.kicad_sch")
@@ -3141,6 +3152,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.1)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58f75d2b-85bd-4f12-ad28-072488d70c67")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4429,6 +4451,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "741c5d52-d2d5-49bb-9897-12339156ef64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/d96b496d-3d04-49c1-b890-eaec76facdf5")
 		(sheetname "/")
 		(sheetfile "Ocean Harness.kicad_sch")
@@ -5499,6 +5532,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.1)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23f4cc47-16c9-4e39-b796-37a50d8521af")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8881,6 +8925,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e94653d4-f57b-423d-8bca-eeb2e2767d3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "SOIC8_NARROW_VIS SOIC8_NARROW_VIS-M SOIC8_NARROW_VIS-L")
 		(path "/8ed81a95-7d1e-4008-a8ac-a95bed6386de")
 		(sheetname "/")
@@ -10700,6 +10755,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.1)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aae969a4-82a7-492e-9c14-245e9058ea23")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

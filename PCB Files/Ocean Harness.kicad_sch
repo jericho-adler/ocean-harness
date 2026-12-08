@@ -40998,6 +40998,15 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 194.31 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "d51da9f6-fd8d-4f4b-94c9-ed025f63ba92")
 		)
@@ -41294,6 +41303,15 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 137.16 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c5588df5-1db9-483d-be48-54d9f40d4c50")
 		)
@@ -41435,6 +41453,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
+			(at 137.16 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -43209,6 +43236,15 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 262.89 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "82ef6fc5-7a41-406f-9a11-dae0aefd6b23")
 		)
@@ -43585,6 +43621,15 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 295.91 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "bb1c9f87-2326-4097-b3ea-ec4a905e662f")
 		)
@@ -43711,6 +43756,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 227.33 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
