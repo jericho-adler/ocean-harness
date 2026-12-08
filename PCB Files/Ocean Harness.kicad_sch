@@ -37944,10 +37944,6 @@
 		(uuid "47c6b8ef-cc01-49f4-a6c3-191fe20fa0b7")
 	)
 	(no_connect
-		(at 110.49 35.56)
-		(uuid "4973862e-9d50-4efd-b970-456daae4d5bb")
-	)
-	(no_connect
 		(at 287.02 50.8)
 		(uuid "4d82428e-7b0f-4da6-a072-eaeafe31da00")
 	)
@@ -38153,6 +38149,46 @@
 			(type default)
 		)
 		(uuid "24753342-b74c-4faa-859a-0b018738a2ac")
+	)
+	(wire
+		(pts
+			(xy 110.49 35.56) (xy 110.49 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10c0c92d-2db2-42ed-b085-ea31d5135e77")
+	)
+	(wire
+		(pts
+			(xy 110.49 43.18) (xy 107.95 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "045efa05-aa73-4aac-90e5-279c97051206")
+	)
+	(wire
+		(pts
+			(xy 100.33 43.18) (xy 100.33 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e8a3a5a-212c-4175-a0e2-65ae847daf96")
+	)
+	(label "ADAS_CAN_H_C"
+		(at 100.33 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f885d2e-5a0a-4b49-a107-7bae41d0e01e")
 	)
 	(wire
 		(pts
@@ -41994,6 +42030,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "270"
+			(at 137.16 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c5588df5-1db9-483d-be48-54d9f40d4c50")
 		)
@@ -42127,6 +42174,17 @@
 			)
 		)
 		(property "Spec" "Analog switch, SPDT, single supply, SOIC-8"
+			(at 137.16 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
 			(at 137.16 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -42922,6 +42980,129 @@
 			(project "Ocean Harness"
 				(path "/9bff95d7-5e0b-4644-a7b2-cd392dfbdb8f"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "My_Components:ESR03EZPJ121")
+		(at 104.14 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "147da501-2545-4b13-8d9a-63f8574298d0")
+		(property "Reference" "R8"
+			(at 104.14 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120"
+			(at 104.14 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "My_Components:Rohm ESR03EZPJ121"
+			(at 104.14 41.402 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "kicad-embed://Rohm ESR series resistors.pdf"
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Car-side CAN termination. With SBU 1 high, U2 switches it across ADAS_CAN_H_C/ADAS_CAN_L_C, so the car half keeps a second terminator when the bus is split; R4 does the same for the ECU half."
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESR03EZPJ121"
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2846664"
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ROHM"
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "Resistor, 120 ohm 5%, anti-surge"
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f005e508-8734-42ad-8ba0-098b3b99f707")
+		)
+		(pin "2"
+			(uuid "0d62fc6c-bcfb-4ab2-b2ab-0aca330703d8")
+		)
+		(instances
+			(project "Ocean Harness"
+				(path "/9bff95d7-5e0b-4644-a7b2-cd392dfbdb8f"
+					(reference "R8")
 					(unit 1)
 				)
 			)

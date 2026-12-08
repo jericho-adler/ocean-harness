@@ -7,7 +7,7 @@ An ADAS CAN interposer for the **Fisker Ocean**, designed in KiCad. It plugs in 
 | | |
 | --- | --- |
 | Board | 89.0 × 72.2 mm, 4 layers, every part on the top side |
-| Parts | 30 components, plus two M3 mounting holes and three fiducials |
+| Parts | 31 components, plus two M3 mounting holes and three fiducials |
 | Mounting | One M3 hole in each gap between the stacked headers |
 | Power | Taken from the harness VBAT on J3 pin 1. No external supply |
 | Comma link | USB-C (J1) carrying 12 V and CAN, comma "OBD-C" style. It's not a USB data port |
@@ -55,13 +55,13 @@ U1 and U2 (Vishay DG419LE SPDT analog switches) decide what happens between the 
 
 With `SBU 1` low, the switches bridge `_C` to `_MOD`, so the car and ECU stay connected and the device only listens. That's the default: R2 + R3 form a 240 Ω pulldown, so it's also the safe state if the device never drives the pin.
 
-With `SBU 1` high, the bridge opens and R4 (120 Ω) is switched across the ECU-side pair, so that segment keeps its own termination. The device is now fully in the middle.
+With `SBU 1` high, the bridge opens and two 120 Ω terminators switch in: U1 puts R4 across the ECU-side pair and U2 puts R8 across the car-side pair, so each segment keeps two terminators. The device is now fully in the middle.
 
 | Power | `SBU 1` | Car ↔ ECU | Comma device |
 | --- | --- | --- | --- |
 | Off | Any | Connected through K1's normally-closed contacts | Isolated |
 | On | Low | Connected through U1/U2 | Listening on both segments |
-| On | High | Cut. The ECU segment is terminated by R4 | In the middle |
+| On | High | Cut. R4 terminates the ECU segment and R8 the car segment | In the middle |
 
 ### Straight passthrough
 
