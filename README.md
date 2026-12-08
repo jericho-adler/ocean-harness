@@ -1,7 +1,5 @@
 # Ocean Harness — V2
 
-# 🧪 IN FABRICATION, NOT YET TESTED 🧪
-
 > [!WARNING]
 > **This branch (`v2`) is a reworked board that has not been built or tested yet.**
 > Treat the design as unproven until it has been bench-tested and run in the car.
