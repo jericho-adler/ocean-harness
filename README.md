@@ -47,7 +47,7 @@ bus. Everything else on CON1 passes straight through.
 | | |
 |---|---|
 | Design | Complete — 0 DRC errors, 0 unconnected |
-| Fabrication | **In fabrication** at JLCPCB |
+| Fabrication | Not started |
 | Testing | Not started |
 
 ## Files
