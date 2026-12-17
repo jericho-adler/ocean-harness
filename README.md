@@ -3,7 +3,6 @@
 > [!WARNING]
 > **This branch (`v2`) is a reworked board that has not been built or tested yet.**
 > Treat the design as unproven until it has been bench-tested and run in the car.
-> The `main` branch holds the last built design (rev 2, with the relay).
 
 An ADAS CAN interposer for the **Fisker Ocean**, designed in KiCad. It plugs in between the car's harness and
 the ADAS ECU's main connector (CON1), so a comma device can sit between the car and the ECU on the ADAS CAN
