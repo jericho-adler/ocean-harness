@@ -10,6 +10,8 @@ bus. Everything else on CON1 passes straight through.
 
 ![Isometric render of the V2 board, showing the stacked vehicle-harness and ADAS-ECU connectors and the USB-C connector](3D%20models/Ocean_Harness_V2.png)
 
+![V2 bumper-case enclosure with the HYDRA label and an arrow pointing to the HYDRA connector end](3D%20models/enclosure/FiskerBoxV2_render.png)
+
 ## Board
 
 - **Board:** 80.75 × 72.2 mm, 4-layer (F.Cu / In1.Cu=GND / In2.Cu / B.Cu), 27 components, 70 nets,
