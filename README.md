@@ -4,6 +4,8 @@ An ADAS CAN interposer for the **Fisker Ocean**, designed in KiCad. It plugs in 
 
 ![Isometric render of the board, showing the stacked vehicle-harness and ADAS-ECU connectors around the relay and USB-C connector](3D%20models/Ocean_Harness_V1.png)
 
+![V1 bumper-case enclosure with the HYDRA label and an arrow pointing to the HYDRA connector end](3D%20models/enclosure/FiskerBoxV1_render.png)
+
 | | |
 | --- | --- |
 | Board | 89.0 × 72.2 mm, 4 layers, every part on the top side |
